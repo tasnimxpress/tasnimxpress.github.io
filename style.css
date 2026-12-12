@@ -277,8 +277,7 @@ h2 { font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 600; l
 .stop.start .stop-dot { border-color: var(--dim); }
 .stop.latest .stop-dot { background: var(--hi); box-shadow: 0 0 0 5px var(--bg), 0 0 0 9px rgba(91,157,255,.18); }
 .stop:hover .stop-dot { background: var(--hi); transform: translate(-50%, -50%) scale(1.25); }
-.stop-card { display: block; position: absolute; left: 0; top: 14px; width: 240px; transform: translateX(-50%); text-align: center; text-decoration: none; padding: 8px 10px; border-radius: 10px; transition: background .2s; }
-a.stop-card:hover { background: var(--panel); }
+.stop-card { display: block; position: absolute; left: 0; top: 14px; width: 240px; transform: translateX(-50%); text-align: center; text-decoration: none; padding: 8px 10px; border-radius: 10px; }
 .stop-date { font-size: 11.5px; color: var(--hi); }
 .stop-title { font-size: 15px; font-weight: 600; line-height: 1.3; color: var(--text); margin-top: 3px; }
 .stop-org { font-size: 11.5px; color: var(--dim); margin-top: 3px; }
@@ -293,7 +292,6 @@ a.stop-card:hover .stop-org i { color: var(--hi); }
   .stop { position: relative; left: auto; top: auto; width: auto; height: auto; }
   .stop-dot { left: -23px; top: 50%; }
   .stop-card { position: static; transform: none; width: auto; text-align: left; padding: 4px 0; }
-  a.stop-card:hover { background: none; }
 }
 
 /* contact */
