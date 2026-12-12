@@ -345,3 +345,13 @@ a.stop-card:hover .stop-org i { color: var(--hi); }
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+
+/* section separation: editorial header (title left, intro right) closed by a hairline */
+.section { margin-top: 80px; }
+.section > .sec-head { max-width: none; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 16px 64px; align-items: end; padding-bottom: 22px; margin-bottom: 32px; border-bottom: 1px solid var(--line-2); position: relative; }
+.section > .sec-head::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 56px; height: 2px; background: var(--hi); }
+.section > .sec-head .sec-sub { margin-top: 0; max-width: 36em; font-size: 15px; }
+@media (max-width: 900px) {
+  .section { margin-top: 60px; }
+  .section > .sec-head { grid-template-columns: 1fr; gap: 10px; }
+}
